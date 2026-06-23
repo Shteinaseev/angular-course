@@ -1,1 +1,49 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'fonts.scss';
+
+:root {
+  --dark-color: #000000;
+  --light-color: #ffffff;
+  --primary-color: #ae7aff;
+}
+
+body {
+  font-family: "JetBrains Mono", sans-serif;  
+  background-color: var(--dark-color);
+  color: var(--light-color);
+}
+
+ul {
+  list-style: none;
+}
+
+.skill-tag {
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  border: 1px solid var(--light-color);
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-right: 0.25rem;
+}
+
+.btn {
+  border: none;
+  background-color: var(--primary-color);
+  color: var(--dark-color);
+  padding: 0.625rem 1.25rem;
+  font-weight: 700;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.h6 {
+    font-size: 1.125rem;
+    line-height: 1.5;
+    font-weight: 800;
+}
+
+.subtitle {
+    font-size: 0.875rem;
+    line-height: 1.5;
+}

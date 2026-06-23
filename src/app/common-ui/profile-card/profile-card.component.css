@@ -1,0 +1,23 @@
+.profile-card {
+  border: 1px solid var(--light-color);
+  padding: 2rem 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+.profile-card__avatar {
+  width: 4.375rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+.profile-card__name {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.avatar-name {
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  gap: 1.25rem;
+}/*# sourceMappingURL=profile-card.component.css.map */
